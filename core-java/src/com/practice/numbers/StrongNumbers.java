@@ -1,3 +1,5 @@
+package com.practice.numbers;
+
 import java.util.Scanner;
 
 /**
